@@ -1,0 +1,2 @@
+# Carmel Convent School
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Ftimesofindia.indiatimes.com%2Fcity%2Fbengaluru%2Fschools-mull-appointments-staggered-timings-for-students%2Farticleshow%2F77839945.cms&psig=AOvVaw2YhG9V3K1m4meElYb5qSSM&ust=1600945108948000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKD0sLeP_-sCFQAAAAAdAAAAABAD)
